@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Cadastro de Alunos</h1>
+
+        <div>
+            <button id="btn-login">Entrar como Admin</button>
+            <button id="btn-sair" class="oculto">Sair</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="area-admin" class="oculto">
+            <h2>Formulário de Cadastro</h2>
+
+            <form id="form-aluno">
+                <input type="hidden" id="id-aluno">
+
+                <label>Escolha a imagem do aluno:</label>
+
+                <select id="foto" required>
+                    <option value="">Selecione uma imagem</option>
+                    <option value="img/aluno1.png">Menina</option>
+                    <option value="img/aluno2.png">Menino</option>
+                </select>
+
+                <label>Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label>Turma:</label>
+                <input type="text" id="turma" required>
+
+                <label>Tempo:</label>
+
+                <input type="number" id="minutos" placeholder="Minutos" required>
+                <input type="number" id="segundos" placeholder="Segundos" required>
+
+                <button type="submit">Salvar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Pessoas Cadastradas</h2>
+            <p id="tipo-usuario">Você está visualizando como aluno.</p>
+
+            <div id="lista-alunos"></div>
+        </section>
+
+        <section>
+            <h2>Gráfico de Tempo</h2>
+            <canvas id="graficoAlunos"></canvas>
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
